@@ -26,4 +26,5 @@ console.log(elsoSzam);
   var globalVar = "I am global";
 }
 
+// console.log(localVar); // This will throw an error
 console.log(globalVar);
